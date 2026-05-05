@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "C:\\Users\\TX851HJ\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "[sql]": {
+    "editor.defaultFormatter": "innoverio.vscode-dbt-power-user",
+    "editor.formatOnSave": true
+  }
+}
