@@ -4,7 +4,7 @@ select
     reviewer_name,
     initcap(comments) as comments,
     upper(sentiment) as sentiment
-from airbnb.raw.raw_reviews limit 50
+from {{source('airbnb', 'reviews')}} limit 50
 
 
 
