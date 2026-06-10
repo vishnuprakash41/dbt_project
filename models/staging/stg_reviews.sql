@@ -7,6 +7,3 @@ select
 from {{source('airbnb', 'reviews')}} limit 50
 
 
-
-
-
